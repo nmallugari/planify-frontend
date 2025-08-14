@@ -4,7 +4,7 @@ import "./App.css";
 export default function App() {
   const [tasks, setTasks] = useState([]);
   const [input, setInput] = useState("");
-  const API_URL = "http://localhost:8000/api"; // <-- Base URL for FastAPI
+  const API_URL = "https://planify-backend-hz4p.onrender.com/api"; // <-- Base URL for FastAPI
 
   // Load tasks from backend on first render
   useEffect(() => {
